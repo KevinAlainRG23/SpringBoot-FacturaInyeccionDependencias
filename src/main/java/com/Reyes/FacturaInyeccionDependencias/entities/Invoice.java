@@ -9,7 +9,7 @@ import java.util.List;
 @Component
 public class Invoice {
     private Client cliente;
-    @Value("${invoice.descriptio}")
+    @Value("${invoice.description}")
     private String Description;
     @Autowired
     private List<Item> item;
