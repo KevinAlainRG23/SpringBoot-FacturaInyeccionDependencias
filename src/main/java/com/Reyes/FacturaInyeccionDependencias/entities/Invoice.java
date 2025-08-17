@@ -37,6 +37,15 @@ public class Invoice {
     public void setItem(List<Item> item) {
         this.item = item;
     }
+
+    public int getTotal(){
+        int total=0;
+
+        for(Item item: item){
+            total += item.getImporte();
+        }
+        return total;
+    }
 }
 
 
